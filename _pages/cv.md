@@ -66,6 +66,8 @@ Awards & Fellowships
   
 Academic Service & Leadership
 ======
+* Invited Panelist
+  * [IWDR Workshop](https://mediated-reality.github.io/dr/iwdr2026/) at [IEEE ISMAR 2026](https://www.ieeeismar.net/2026/)
 * Reviewers
   * NeurIPS, CVPR, WACV, TVCG, CHI, IMWUT, AH
 * Minister of Culture, Liaison Center, Student Union of Shanghai Jiaotong University
